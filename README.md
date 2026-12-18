@@ -1,7 +1,7 @@
 # 🖼️ WeeGleek
 
 > [!NOTE]
-> **gleek (verb and noun)** Northern Irish term, meaning to peep, glance, or gape—like sneaking a quick look or staring with your mouth open.
+> **gleek (verb and noun)** Northern Irish / Scots term, meaning to peep, glance, or gape—like sneaking a quick look or staring with your mouth open.
 
 ---
 
