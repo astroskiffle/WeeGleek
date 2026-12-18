@@ -1,5 +1,10 @@
 # 🖼️ WeeGleek
 
+> [!NOTE]
+> **gleek (verb and noun)** Northern Irish term, meaning to peep, glance, or gape—like sneaking a quick look or staring with your mouth open.
+
+---
+
 **WeeGleek is a lightweight, 100% offline desktop image viewer built for speed and complete user privacy.** 
 
 When you need a lightning-fast, no-nonsense browsing experience from an image viewer, but want peace of mind that your data never leaves your local machine, WeeGleek is built for you. 
